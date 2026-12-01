@@ -2,7 +2,7 @@ name: Daily Digest
 
 on:
   schedule:
-    - cron: '58 4 * * *' # 04:58 UTC daily, try to avoid Github bottlenecks
+    - cron: '13 6 * * *' # 06:13 UTC daily, try to avoid Github bottlenecks
   workflow_dispatch: # Allow manual triggers
 
 jobs:
